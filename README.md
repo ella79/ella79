@@ -1,6 +1,6 @@
 # Hi, I'm Emanuela
 
-📍 Timisoara, Romania · UTC+2
+📍 Romania · UTC+2
 
 🌐 Senior QA Automation Engineer
 
